@@ -1,0 +1,8 @@
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\bin\Debug\PoputchikiV1.exe.config
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\bin\Debug\PoputchikiV1.exe
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\bin\Debug\PoputchikiV1.pdb
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\obj\Debug\PoputchikiV1.csproj.AssemblyReference.cache
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\obj\Debug\PoputchikiV1.csproj.CoreCompileInputs.cache
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\obj\Debug\PoputchikiV1.exe
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\obj\Debug\PoputchikiV1.pdb
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V1_Basic\obj\Debug\PoputchikiV1.exe.config
