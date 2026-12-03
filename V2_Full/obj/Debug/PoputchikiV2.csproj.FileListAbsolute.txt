@@ -1,0 +1,15 @@
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\bin\Debug\PoputchikiV2.exe.config
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\bin\Debug\PoputchikiV2.exe
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\bin\Debug\PoputchikiV2.pdb
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.csproj.AssemblyReference.cache
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.csproj.CoreCompileInputs.cache
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.exe
+C:\Users\Student2\Downloads\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\bin\Debug\PoputchikiV2.exe.config
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\bin\Debug\PoputchikiV2.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\bin\Debug\PoputchikiV2.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.csproj.AssemblyReference.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.exe.config
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.csproj.CoreCompileInputs.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Сибирёв\Poputchiki_v1_v2\Poputchiki\V2_Full\obj\Debug\PoputchikiV2.pdb
